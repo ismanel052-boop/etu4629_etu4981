@@ -82,11 +82,11 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | en cours | pas encore affiche sur une page |
-| [ ] | Formulaire de saisie : date et heure de fin | | en cours | pas encore affiche sur une page |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | en cours |  pas encore affiche sur une page|
-| [ ] | Formulaire de saisie : montant du carburant | | en cours | pas encore affiche sur une page |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| [ ] | Formulaire de saisie : date et heure de début | | en cours |  afficher sur une page mais ne marche pas |
+| [ ] | Formulaire de saisie : date et heure de fin | | en cours | afficher sur une page mais ne marche pas |
+| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | en cours |  afficher sur une page mais ne marche pas |
+| [ ] | Formulaire de saisie : montant du carburant | | en cours | afficher sur une page mais ne marche pas |
+| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | en cours | En train de commencer |
 
 ## 4. Requêtes : bénéfices et rentabilité
 

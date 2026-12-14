@@ -1,7 +1,6 @@
 <?php
 namespace App\Controllers;
-
-use App\Models\EtudiantModel;
+use App\Models\TournerModel;
 use Flight;
 
 class TournerController
@@ -16,3 +15,4 @@ class TournerController
     }
     
 }
+?>
