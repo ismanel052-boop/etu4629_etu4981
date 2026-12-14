@@ -1,3 +1,5 @@
+CREATE DATABASE livraison;
+
 CREATE TABLE moto (
 	id INT PRIMARY KEY,
 	marque VARCHAR(100),
@@ -9,15 +11,6 @@ CREATE TABLE livreur (
 	nom VARCHAR(100),
 	prenom VARCHAR(100),
     telephone INT
-);
-
-CREATE TABLE livreur_moto(
-	id INT PRIMARY KEY,
-	id_livreur INT,
-	date DATE 
-	kilometre INT,
-	montantRecette VARCHAR(100),
-	montantCarburant VARCHAR(100)
 );
 
 CREATE TABLE depot(
@@ -41,8 +34,8 @@ CREATE TABLE distance(
 
 CREATE TABLE tourner(
     id INT PRIMARY KEY,
-    date_debut DATE,
-    date_fin DATE,
+    date_debut DATETIME,
+    date_fin DATETIME,
     recette INT,
     carburant DECIMAL,
     id_moto INT,
