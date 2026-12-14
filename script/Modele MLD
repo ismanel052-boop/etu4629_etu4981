@@ -1,0 +1,48 @@
+Une cooperative de livraison posséde plusieur moto et plusieur livreur 
+
+Table Livreur   - id
+		-nom 
+              	-prenom
+              	-telephone
+              
+Table Moto -id
+	   -nom
+	   - matricule
+	   -marque
+	      
+depot -id 
+      -nom_zone
+      -adresse en varchar()
+      
+zone_livraison :  -id
+		  -nom_zone
+		  
+Distance : - id
+	    -id_zone
+	    -id_depot
+	    -distance_km
+	    
+		  
+Panne : id
+	id_moto
+	date_debut
+	date_fin
+
+Tourner -id 
+	-id_moto
+	-id_livreur
+	-id_depot
+	-id_zone
+	-distance
+	-date_debut(avec heure )
+	-date_fin(avec heure)
+	-montant
+	-montant_carburant
+
+Paramètre_salaire:
+ 		 -id_parametre
+ 		 -versement_min 
+ 		 -pourcentage1
+ 		 -pourcentage2
+ 		 
+
