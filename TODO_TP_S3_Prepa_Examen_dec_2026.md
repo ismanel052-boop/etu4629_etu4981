@@ -23,7 +23,7 @@
 | Étudiant 2 :  |Hasintsoaa|
 | SGBD choisi (MySQL ou PostgreSQL) |MySQL|
 | Lien du dépôt Git |https://github.com/ismanel052-boop/etu4629_etu4981|
-| Date de dernière mise à jour |14-12-2026|
+| Date de dernière mise à jour |15-12-2026|
 
 ## Avancement global
 
