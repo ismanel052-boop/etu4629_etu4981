@@ -1,7 +1,7 @@
 <?php
 namespace App\Models;
-use PD0;
-class MotoModel 
+use PDO;
+class MotoModels 
 {
     public function __construct(PDO $db)
     {

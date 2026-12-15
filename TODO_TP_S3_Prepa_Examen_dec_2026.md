@@ -29,10 +29,10 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
+| 0. Préparation | 6 / 6 |
+| 1. Conception de la base | 7  / 8 |
+| 2. Jeu de données de test | 6  / 6 |
+| 3. Saisie des tournées | 5 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |
@@ -45,10 +45,10 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | Bloqué |On ne sait pas où envoyer|
+| [x] | Dépôt Git créé et partagé avec l'enseignant | | Bloqué |On ne sait pas où envoyer|
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |etu4981| Fait |La création est claire et facile grâce au ancien modèle|
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Connexion à la base configurée et testée | | À faire | |
 | [x] | Répartition des tâches entre les deux membres du binôme | | Fait | |
 | [x] | Lecture complète du sujet et liste des questions au besoin | | Fait | |
 
@@ -57,7 +57,7 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | Bloqué |On sait pas si il faut créer une fonction dans la base de données ou quoi |
-| [ ] | Modèle conceptuel de données (MCD) dessiné |etu4629| En cours | |
+| [x] | Modèle conceptuel de données (MCD) dessiné |etu4629| En cours | |
 | [x] | Modèle logique de données (MLD) rédigé |etu4629| Fait | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison |etu4981| Fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) |etu4981| Fait | |
@@ -82,11 +82,11 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | en cours |  afficher sur une page mais ne marche pas |
-| [ ] | Formulaire de saisie : date et heure de fin | | en cours | afficher sur une page mais ne marche pas |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | en cours |  afficher sur une page mais ne marche pas |
-| [ ] | Formulaire de saisie : montant du carburant | | en cours | afficher sur une page mais ne marche pas |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | en cours | En train de commencer |
+| [x] | Formulaire de saisie : date et heure de début |4629 | fait |  J ai utiliser datelocaltime pour avoir une date et une heure |
+| [x] | Formulaire de saisie : date et heure de fin | 4629 | fait | J ai utiliser datelocaltime pour avoir une date et une heure |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | 4629| fait |  fini |
+| [x] | Formulaire de saisie : montant du carburant | 4629| fait | fini |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début |4629 | fait | fini |
 
 ## 4. Requêtes : bénéfices et rentabilité
 

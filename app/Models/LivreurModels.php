@@ -1,7 +1,7 @@
 <?php
 namespace App\Models;
-use PD0;
-class LivreurModel 
+use PDO;
+class LivreurModels
 {
     public function __construct(PDO $db)
     {
